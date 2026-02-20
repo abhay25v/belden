@@ -12,8 +12,18 @@ __pycache__/
 .Python
 env/
 venv/
+.venv/
 ENV/
 *.egg-info/
+.mypy_cache/
+.ruff_cache/
+*.prof
+*.lprof
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
 
 # IDE
 .vscode/
